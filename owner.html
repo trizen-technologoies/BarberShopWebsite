@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Strop | The owner's side</title>
+    <meta name="description" content="The owner's side of Strop, a fictional barbers created as a concept by Trizen Technologies." />
+    <meta name="theme-color" content="#090c0a" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  </head>
+  <body class="owner">
+    <div class="login" data-login>
+      <img class="login__photo" src="media/stills/s1-outside.webp" alt="" />
+      <div class="login__card">
+        <p class="login__mark">STROP</p>
+        <p class="label">The owner’s side</p>
+        <h1 class="login__title">Welcome back, <span data-owner>Sully</span>.</h1>
+        <form class="login__form" data-login-form>
+          <label class="field">
+            <span>Shop PIN</span>
+            <input type="password" value="1916" inputmode="numeric" autocomplete="off" aria-describedby="pin-note" />
+          </label>
+          <button class="button button--brass" type="submit"><span>Open the dashboard</span></button>
+        </form>
+        <p class="login__note" id="pin-note">A demonstration: the PIN is filled in for you.</p>
+      </div>
+    </div>
+
+    <div class="app" data-app hidden>
+      <aside class="side">
+        <a class="side__logo" href="index.html">STROP</a>
+        <p class="side__studio label" data-for-line>Northern Quarter, Manchester</p>
+        <nav class="side__nav" aria-label="Dashboard">
+          <button type="button" data-view="leads" aria-current="page">Bookings <span data-count></span></button>
+          <button type="button" data-view="chairs">Chairs</button>
+        </nav>
+        <div class="side__auto">
+          <p class="label">Running on its own</p>
+          <ul>
+            <li>Confirmation texts</li>
+            <li>Reminders the day before</li>
+            <li>Walk-in queue texts</li>
+            <li>Review requests</li>
+            <li>“Due a trim?” rebooking</li>
+            <li>Missed calls answered</li>
+          </ul>
+        </div>
+        <a class="side__back link" href="index.html#book">Back to the website</a>
+      </aside>
+
+      <main class="main">
+        <header class="top">
+          <div>
+            <p class="label" data-today></p>
+            <h1 class="top__title">Good <span data-part-of-day>morning</span>, <span data-owner>Sully</span>.</h1>
+          </div>
+          <p class="top__demo">A demonstration by Trizen Technologies. Your booking lives only in this browser.</p>
+        </header>
+
+        <section class="stats" aria-label="This week">
+          <div class="stat">
+            <p class="label">Booked this week</p>
+            <p class="stat__value" data-stat="week">87</p>
+            <p class="stat__note">12 more than last week</p>
+          </div>
+          <div class="stat">
+            <p class="label">Takings</p>
+            <p class="stat__value" data-stat="takings">£2,786</p>
+            <p class="stat__note">Paid in the shop</p>
+          </div>
+          <div class="stat">
+            <p class="label">Chairs filled</p>
+            <p class="stat__value">91%</p>
+            <p class="stat__note">Across all three</p>
+          </div>
+          <div class="stat">
+            <p class="label">No-shows</p>
+            <p class="stat__value">0</p>
+            <p class="stat__note">Since reminders went on</p>
+          </div>
+          <div class="stat">
+            <p class="label">Come back</p>
+            <p class="stat__value">72%</p>
+            <p class="stat__note">Rebook within five weeks</p>
+          </div>
+        </section>
+
+        <p class="notice" data-queue hidden><span class="notice__dot" aria-hidden="true"></span><span data-queue-text></span></p>
+
+        <section class="view" data-panel="leads" aria-labelledby="leads-title">
+          <header class="view__head">
+            <h2 id="leads-title">Bookings</h2>
+            <p>Everyone who booked or asked this week, wherever they found you. Each one answered without anyone putting the clippers down.</p>
+          </header>
+          <div class="view__body">
+            <p class="example" data-example hidden>
+              This is an example booking. <a class="link" href="index.html#book">Book on the website</a> and yours appears here instead.
+            </p>
+            <div class="table-wrap">
+              <table class="leads">
+                <thead>
+                  <tr>
+                    <th scope="col">Customer</th>
+                    <th scope="col">Service</th>
+                    <th scope="col">Barber</th>
+                    <th scope="col">When</th>
+                    <th scope="col">Came from</th>
+                    <th scope="col">Status</th>
+                    <th scope="col">What happens next</th>
+                  </tr>
+                </thead>
+                <tbody data-leads></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section class="view" data-panel="chairs" aria-labelledby="chairs-title" hidden>
+          <header class="view__head">
+            <h2 id="chairs-title">Chairs</h2>
+            <p><span data-day></span>. Three chairs, the day in half-hours. Your booking is the one in brass.</p>
+          </header>
+          <div class="view__body">
+            <div class="chairs-wrap" data-chairs></div>
+          </div>
+        </section>
+      </main>
+
+      <aside class="drawer" data-drawer aria-hidden="true" aria-labelledby="drawer-title" role="dialog"></aside>
+      <div class="scrim" data-scrim></div>
+    </div>
+
+    <script type="module" src="/src/owner.js"></script>
+  </body>
+</html>

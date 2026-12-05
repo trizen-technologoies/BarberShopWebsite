@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Strop | Barbers in the Northern Quarter, Manchester</title>
+    <meta name="description" content="Strop is a fictional barbers in Manchester's Northern Quarter, created as a concept by Trizen Technologies." />
+    <meta name="theme-color" content="#090c0a" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preload" as="image" href="media/hero/frames/0000.webp" media="(min-width: 900px) and (min-height: 560px)" />
+    <link rel="preload" as="image" href="media/hero/frames-tall/0000.webp" media="(max-width: 899px) and (orientation: portrait)" />
+    <link rel="preload" as="image" href="media/hero/frames-sm/0000.webp" media="(orientation: landscape) and (max-width: 899px), (orientation: landscape) and (max-height: 559px)" />
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#shop" data-go>Skip the film</a>
+
+    <!-- The loader: two shop doors that swing apart onto the film's first frame (the same doors). -->
+    <div class="intro" data-intro aria-hidden="true">
+      <div class="intro__door intro__door--left" data-door><i class="intro__handle"></i></div>
+      <div class="intro__door intro__door--right" data-door><i class="intro__handle"></i></div>
+      <i class="intro__glow" data-intro-glow></i>
+      <div class="intro__content">
+        <p class="intro__word" data-intro-word>STROP</p>
+        <p class="intro__note mono" data-intro-note>Barbers · Northern Quarter · Est. 2016</p>
+        <span class="intro__bar"><i data-intro-bar></i></span>
+      </div>
+    </div>
+
+    <header class="nav" data-nav>
+      <a class="nav__logo" href="#top" data-go aria-label="Strop, back to the start">
+        <span class="nav__word">STROP</span>
+        <span class="nav__sub mono">Barbers · Est. 2016</span>
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="#shop" data-go>The shop</a>
+        <a href="#prices" data-go>Prices</a>
+        <a href="#barbers" data-go>Barbers</a>
+        <a href="#work" data-go>Work</a>
+        <a href="#visit" data-go>Visit</a>
+      </nav>
+      <div class="nav__end">
+        <p class="nav__status mono" data-nav-status></p>
+        <a class="button button--brass nav__book" href="#book" data-go data-magnetic><span>Book a chair</span></a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="sheet" data-menu-toggle>
+          <span class="visually-hidden">Open the menu</span><i></i><i></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="sheet" id="sheet" data-sheet hidden>
+      <nav class="sheet__links" aria-label="Sections">
+        <a href="#shop" data-go><span class="mono">01</span>The shop</a>
+        <a href="#prices" data-go><span class="mono">02</span>Prices</a>
+        <a href="#barbers" data-go><span class="mono">03</span>Barbers</a>
+        <a href="#work" data-go><span class="mono">04</span>Work</a>
+        <a href="#book" data-go><span class="mono">05</span>Book</a>
+        <a href="#visit" data-go><span class="mono">06</span>Visit</a>
+      </nav>
+      <p class="sheet__foot mono">7 Copper Row, Manchester M4<br />Open seven days</p>
+    </div>
+
+    <main id="main">
+      <!-- The opening: the film follows the scroll, from the closed doors to the clippers. -->
+      <section class="hero" id="top" data-hero aria-label="Stepping inside Strop">
+        <div class="hero__stage">
+          <div class="hero__depth" data-depth>
+            <div class="hero__frame" data-frame>
+              <img class="hero__poster" data-poster alt="" />
+              <canvas class="hero__film" data-film aria-hidden="true"></canvas>
+            </div>
+            <div class="hero__shade" aria-hidden="true"></div>
+            <div class="hero__dim" aria-hidden="true"></div>
+          </div>
+          <div class="hero__copy" data-copy aria-live="polite"></div>
+          <div class="hero__hud">
+            <p class="hero__rec mono" aria-hidden="true"><i></i>Reel 01<span> · <b data-timecode>00:00:00:00</b></span></p>
+            <span class="hero__track" aria-hidden="true"><i data-progress></i></span>
+            <button class="hero__skip mono" type="button" data-skip-hero>Skip the film</button>
+          </div>
+          <p class="hero__cue mono" data-cue aria-hidden="true"><span>Scroll to step inside</span><i></i></p>
+        </div>
+      </section>
+
+      <!-- Everything after the film: one sheet that rises over its last frame. -->
+      <div class="page" data-page>
+        <div class="tapes" data-tapes aria-hidden="true">
+          <div class="tape tape--cream"><div class="tape__track" data-tape></div></div>
+          <div class="tape tape--green"><div class="tape__track" data-tape data-reverse></div></div>
+        </div>
+
+        <!-- 01 The shop, live -->
+        <section class="section shop" id="shop" aria-labelledby="shop-title">
+          <header class="head">
+            <p class="folio" data-fade><span class="folio__no">Nº 01</span><span>The shop</span><span class="folio__count">01 / 06</span></p>
+            <h2 class="title" id="shop-title" data-rise>A proper<br /><em>barbers.</em></h2>
+          </header>
+
+          <div class="shop__grid">
+            <div class="shop__text">
+              <p class="deck" data-fade>
+                Three chairs on a cobbled corner of the Northern Quarter. Walk in, or join the queue from your phone and finish your
+                coffee. Either way you’re in a chair in no time, and you leave sharper than you came.
+              </p>
+              <dl class="facts" data-fade>
+                <div><dt class="label">Since</dt><dd>2016</dd></div>
+                <div><dt class="label">Chairs</dt><dd>3</dd></div>
+                <div><dt class="label">Google</dt><dd>4.9<small>★</small></dd></div>
+                <div><dt class="label">Walk-ins</dt><dd>Always</dd></div>
+              </dl>
+            </div>
+
+            <article class="live" data-live data-fade aria-labelledby="live-title">
+              <header class="live__head">
+                <p class="label"><i class="live__dot" aria-hidden="true"></i><span id="live-title">Chairs right now</span></p>
+                <p class="live__status mono" data-live-status></p>
+              </header>
+              <div class="live__clock" data-clock role="img" aria-label="The time in Manchester"></div>
+              <p class="live__date mono"><span data-live-date></span> · Manchester</p>
+              <ul class="chairs" data-chairs aria-live="polite"></ul>
+              <div class="queue">
+                <div class="queue__wait">
+                  <p class="label">Walk-in wait</p>
+                  <p class="queue__time" data-wait>—</p>
+                  <p class="queue__note" data-wait-note></p>
+                </div>
+                <button class="button button--cream queue__open" type="button" data-queue-open data-magnetic><span>Join the queue</span></button>
+                <form class="queue__form" data-queue-form novalidate hidden>
+                  <label class="field"><span>Name</span><input name="name" autocomplete="given-name" placeholder="Ola" /></label>
+                  <label class="field"><span>Mobile</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="07700 900456" /></label>
+                  <button class="button button--brass" type="submit"><span>Hold my place</span></button>
+                  <p class="queue__error" data-queue-error role="alert"></p>
+                </form>
+                <p class="queue__done" data-queue-done hidden role="status"></p>
+              </div>
+            </article>
+          </div>
+
+          <figure class="shop__photo">
+            <div class="shop__frame" data-reveal-media>
+              <img
+                src="media/stills/s2-inside.webp"
+                srcset="media/stills/s2-inside-sm.webp 900w, media/stills/s2-inside.webp 1536w"
+                sizes="100vw"
+                alt="Inside Strop in the evening: three green leather barber chairs, brass lamps and tall mirrors"
+                width="1536"
+                height="1024"
+                loading="lazy"
+                decoding="async"
+                data-parallax="7"
+              />
+            </div>
+            <figcaption class="mono"><span>Fig. 1</span>Three chairs, one long mirror, the lamps on till eight.</figcaption>
+          </figure>
+        </section>
+
+        <!-- 02 Prices: the letter board -->
+        <section class="section prices" id="prices" aria-labelledby="prices-title">
+          <header class="head">
+            <p class="folio" data-fade><span class="folio__no">Nº 02</span><span>Prices</span><span class="folio__count">02 / 06</span></p>
+            <h2 class="title" id="prices-title" data-rise>Read the board.<br /><em>Pick your cut.</em></h2>
+            <p class="deck" data-fade>Every price fixed and written up on the board, like it always has been. Tap a line and we’ll carry it straight into your booking.</p>
+          </header>
+
+          <div class="prices__body">
+            <div class="letterboard" data-board data-fade>
+              <div class="letterboard__felt">
+                <p class="letterboard__row letterboard__row--head" data-board-text="STROP BARBERS" aria-hidden="true"></p>
+                <p class="letterboard__row letterboard__row--sub" data-board-text="PRICE LIST · EST 2016" aria-hidden="true"></p>
+                <i class="letterboard__pointer" data-pointer aria-hidden="true"></i>
+                <ul class="letterboard__lines" data-board-lines role="radiogroup" aria-label="Services and prices"></ul>
+                <p class="letterboard__row letterboard__row--foot" data-board-text="WALK-INS WELCOME" aria-hidden="true"></p>
+              </div>
+            </div>
+
+            <aside class="pick" data-pick data-fade aria-live="polite">
+              <p class="label">Your pick</p>
+              <h3 class="pick__name" data-pick-name>Skin fade</h3>
+              <p class="pick__meta mono" data-pick-meta>45 min in the chair</p>
+              <p class="pick__price odo" data-odometer></p>
+              <p class="pick__line" data-pick-line></p>
+              <p class="pick__best"><img data-pick-face alt="" width="40" height="40" /><span data-pick-best></span></p>
+              <button type="button" class="button button--ink pick__book" data-pick-book data-magnetic><span>Book a skin fade</span></button>
+            </aside>
+          </div>
+        </section>
+
+        <!-- 03 The barbers -->
+        <section class="section barbers" id="barbers" aria-labelledby="barbers-title">
+          <header class="head">
+            <p class="folio" data-fade><span class="folio__no">Nº 03</span><span>The barbers</span><span class="folio__count">03 / 06</span></p>
+            <h2 class="title" id="barbers-title" data-rise>Three chairs.<br /><em>Three pairs of hands.</em></h2>
+          </header>
+          <div class="deck3d" aria-roledescription="carousel" aria-label="The barbers" tabindex="0">
+            <div class="deck3d__stage" data-cards data-cursor="Drag"></div>
+          </div>
+          <div class="deck3d__controls">
+            <button type="button" class="round deck3d__prev" data-deck-prev aria-label="Previous barber" data-magnetic>←</button>
+            <div class="dots" data-dots></div>
+            <p class="deck3d__viewing mono" data-viewing></p>
+            <button type="button" class="round deck3d__next" data-deck-next aria-label="Next barber" data-magnetic>→</button>
+          </div>
+        </section>
+
+        <!-- 04 The work -->
+        <section class="section work" id="work" aria-labelledby="work-title">
+          <header class="head">
+            <p class="folio" data-fade><span class="folio__no">Nº 04</span><span>The work</span><span class="folio__count">04 / 06</span></p>
+            <h2 class="title" id="work-title" data-rise>Fresh off<br /><em>the chair.</em></h2>
+          </header>
+
+          <div class="bento">
+            <button type="button" class="tile tile--a" data-tile data-cursor="View" data-large="media/stills/s6-fade.webp" data-caption="A skin fade, blended into a textured crop">
+              <span class="tile__media" data-reveal-media><img src="media/stills/s6-fade-sm.webp" alt="The back of a client's head with a fresh, blended skin fade" width="640" height="960" loading="lazy" /></span>
+              <span class="tile__no mono">01</span><span class="tile__cap">Skin fade</span>
+            </button>
+            <button type="button" class="tile tile--b" data-tile data-cursor="View" data-large="media/stills/s8-towel.webp" data-caption="The hot towel shave, three towels deep">
+              <span class="tile__media" data-reveal-media><img src="media/stills/s8-towel-sm.webp" alt="Sully presses a steaming hot towel over a reclined client's face" width="900" height="600" loading="lazy" /></span>
+              <span class="tile__no mono">02</span><span class="tile__cap">Hot towel</span>
+            </button>
+            <button type="button" class="tile tile--c" data-tile data-cursor="View" data-large="media/stills/s7-razor.webp" data-caption="A beard lined up with a straight razor">
+              <span class="tile__media" data-reveal-media><img src="media/stills/s7-razor-sm.webp" alt="A barber lines up a client's beard with a straight razor" width="720" height="720" loading="lazy" /></span>
+              <span class="tile__no mono">03</span><span class="tile__cap">Razor line-up</span>
+            </button>
+            <button type="button" class="tile tile--d" data-tile data-cursor="View" data-large="media/stills/s11-mirror.webp" data-caption="The reveal: a fresh cut in the mirror">
+              <span class="tile__media" data-reveal-media><img src="media/stills/s11-mirror-sm.webp" alt="A client smiles at his finished cut in the mirror while the barber holds up a hand mirror" width="720" height="720" loading="lazy" /></span>
+              <span class="tile__no mono">04</span><span class="tile__cap">The reveal</span>
+            </button>
+            <button type="button" class="tile tile--e" data-tile data-cursor="View" data-large="media/stills/s9-chair.webp" data-caption="Chair 01, waiting under its lamp">
+              <span class="tile__media" data-reveal-media><img src="media/stills/s9-chair-sm.webp" alt="An empty green leather barber chair under a single brass lamp" width="640" height="960" loading="lazy" /></span>
+              <span class="tile__no mono">05</span><span class="tile__cap">The chair</span>
+            </button>
+            <button type="button" class="tile tile--f" data-tile data-cursor="View" data-large="media/stills/s10-kit.webp" data-caption="Clippers, razor, strop: the kit">
+              <span class="tile__media" data-reveal-media><img src="media/stills/s10-kit-sm.webp" alt="Clippers, a straight razor, combs, a leather strop and scissors laid out on a walnut counter" width="900" height="600" loading="lazy" /></span>
+              <span class="tile__no mono">06</span><span class="tile__cap">The kit</span>
+            </button>
+          </div>
+
+          <div class="reviews">
+            <div class="reviews__score" data-fade>
+              <p class="reviews__rating" data-count="4.9">4.9</p>
+              <p class="reviews__stars" aria-label="Five stars">★★★★★</p>
+              <p class="mono">386 reviews on Google</p>
+            </div>
+            <blockquote class="quote" data-fade>
+              <p>“Best fade I’ve had in Manchester, and I’ve tried most of them. Dev is a magician with a pair of clippers.”</p>
+              <footer class="mono"><strong>Kieran M.</strong> Skin fade</footer>
+            </blockquote>
+            <blockquote class="quote" data-fade>
+              <p>“Joined the queue from the tram stop and was in the chair twenty minutes later. A proper barbers.”</p>
+              <footer class="mono"><strong>Ola A.</strong> Walk-in</footer>
+            </blockquote>
+            <blockquote class="quote" data-fade>
+              <p>“Took my lad for his first haircut. Jade had him laughing the whole way through. We’ll be back.”</p>
+              <footer class="mono"><strong>Rachel T.</strong> Kids’ cut</footer>
+            </blockquote>
+          </div>
+        </section>
+
+        <!-- 05 Book -->
+        <section class="section book" id="book" aria-labelledby="book-title">
+          <header class="head">
+            <p class="folio" data-fade><span class="folio__no">Nº 05</span><span>Book</span><span class="folio__count">05 / 06</span></p>
+            <h2 class="title" id="book-title" data-rise>Grab<br /><em>a chair.</em></h2>
+            <p class="deck" data-fade>Thirty seconds, start to finish. We text to confirm, again the day before, and when you’re due a trim.</p>
+          </header>
+
+          <div class="book__body" data-book-body>
+            <div class="wizard" data-wizard data-fade>
+              <div class="wizard__tabs" role="tablist" aria-label="Booking steps">
+                <button type="button" role="tab" data-tab aria-selected="true"><span class="mono">01</span>Service</button>
+                <button type="button" role="tab" data-tab><span class="mono">02</span>Barber</button>
+                <button type="button" role="tab" data-tab><span class="mono">03</span>When</button>
+                <button type="button" role="tab" data-tab><span class="mono">04</span>You</button>
+                <i class="wizard__progress" aria-hidden="true"><b data-progress-bar></b></i>
+              </div>
+              <form class="wizard__form" data-book-form novalidate>
+                <fieldset class="wizard__step" data-step>
+                  <legend class="wizard__legend">What are we doing?</legend>
+                  <div class="options options--services" data-services></div>
+                </fieldset>
+                <fieldset class="wizard__step" data-step hidden>
+                  <legend class="wizard__legend">Whose chair?</legend>
+                  <div class="options options--barbers" data-barbers></div>
+                </fieldset>
+                <fieldset class="wizard__step" data-step hidden>
+                  <legend class="wizard__legend">When suits?</legend>
+                  <div class="days" data-days></div>
+                  <div class="times" data-times></div>
+                </fieldset>
+                <fieldset class="wizard__step" data-step hidden>
+                  <legend class="wizard__legend">Who’s coming in?</legend>
+                  <div class="fields">
+                    <label class="field"><span>Name</span><input name="name" autocomplete="name" placeholder="James Carter" /></label>
+                    <label class="field"><span>Mobile</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="07700 900123" /></label>
+                    <label class="field field--wide"><span>Email <em>optional</em></span><input name="email" type="email" autocomplete="email" placeholder="you@example.com" /></label>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" name="rebook" checked />
+                    <span class="toggle__track" aria-hidden="true"><i></i></span>
+                    <span class="toggle__text">Text me when I’m due a trim <em>in about three weeks</em></span>
+                  </label>
+                </fieldset>
+                <p class="wizard__error" data-book-error role="alert"></p>
+                <div class="wizard__foot">
+                  <button type="button" class="link wizard__back" data-back hidden>Back</button>
+                  <p class="wizard__count mono" data-step-count>Step 1 of 4</p>
+                  <button type="submit" class="button button--brass" data-next data-magnetic><span>Continue</span></button>
+                </div>
+              </form>
+            </div>
+
+            <aside class="ticket" aria-label="Your booking" data-fade>
+              <p class="label">Your booking</p>
+              <p class="ticket__brand">STROP</p>
+              <dl class="ticket__rows">
+                <div><dt>Service</dt><dd data-ticket="service"></dd></div>
+                <div><dt>Barber</dt><dd data-ticket="barber"></dd></div>
+                <div><dt>When</dt><dd data-ticket="when"></dd></div>
+                <div><dt>In the chair</dt><dd data-ticket="length"></dd></div>
+              </dl>
+              <p class="ticket__total"><span>Total</span><strong data-ticket="total"></strong></p>
+              <p class="ticket__note">Pay in the shop. Free to change or cancel up to two hours before.</p>
+            </aside>
+
+            <div class="booked" data-booked hidden>
+              <div class="booked__text">
+                <p class="label" data-booked-rise>Booking confirmed</p>
+                <h3 class="booked__title" tabindex="-1" data-booked-rise>You’re in, <em data-booked-name></em></h3>
+                <p class="booked__when" data-booked-when data-booked-rise></p>
+                <p class="booked__next" data-booked-rise>
+                  That text went out the moment you pressed confirm. Now see the same booking from the other side: what Sully sees, and
+                  everything that happens next without anyone lifting a finger.
+                </p>
+                <div class="booked__actions" data-booked-rise>
+                  <a class="button button--brass" href="owner.html" data-magnetic><span>See what the owner sees</span></a>
+                  <a class="link" data-ics href="#" download="strop-booking.ics">Add to my calendar</a>
+                  <button class="link" type="button" data-book-again>Change the booking</button>
+                </div>
+                <p class="booked__note mono" data-booked-rise>A demonstration. No booking was made and no text was sent.</p>
+              </div>
+              <div class="phone" aria-hidden="true">
+                <div class="phone__screen">
+                  <p class="phone__time" data-phone-time>09:41</p>
+                  <p class="phone__avatar">S</p>
+                  <p class="phone__from">STROP</p>
+                  <p class="phone__label">Text message · now</p>
+                  <div class="phone__thread">
+                    <div class="bubble bubble--typing" data-typing><i></i><i></i><i></i></div>
+                    <p class="bubble" data-sms hidden></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 06 Visit -->
+        <section class="section visit" id="visit" aria-labelledby="visit-title">
+          <header class="head">
+            <p class="folio" data-fade><span class="folio__no">Nº 06</span><span>Visit</span><span class="folio__count">06 / 06</span></p>
+            <h2 class="title" id="visit-title" data-rise>Find<br /><em>the pole.</em></h2>
+          </header>
+          <div class="visit__body">
+            <div class="visit__text" data-fade>
+              <p class="visit__status mono" data-open-status></p>
+              <address>7 Copper Row<br />Northern Quarter<br />Manchester M4</address>
+              <p class="visit__phone"><a href="tel:+441614960718">0161 496 0718</a></p>
+              <p><a class="button button--ghost" data-directions href="https://www.google.com/maps" target="_blank" rel="noopener" data-magnetic><span>Get directions</span></a></p>
+              <table class="visit__hours" data-hours><tbody></tbody></table>
+              <p class="visit__note">Five minutes’ walk from Piccadilly, two from the Market Street tram stop. Look for the pole.</p>
+            </div>
+            <div class="visit__map" data-map data-fade>
+              <!-- The live map draws over this once it has loaded; this stays if it can't. -->
+              <svg class="map" viewBox="0 0 600 520" aria-hidden="true">
+                <rect width="600" height="520" class="map__ground" />
+                <g class="map__blocks">
+                  <rect x="30" y="40" width="150" height="110" rx="4" /><rect x="210" y="40" width="130" height="110" rx="4" />
+                  <rect x="370" y="40" width="200" height="110" rx="4" /><rect x="30" y="180" width="150" height="130" rx="4" />
+                  <rect x="370" y="180" width="200" height="130" rx="4" /><rect x="30" y="340" width="150" height="150" rx="4" />
+                  <rect x="210" y="340" width="130" height="150" rx="4" /><rect x="370" y="340" width="200" height="150" rx="4" />
+                </g>
+                <rect x="210" y="180" width="130" height="130" rx="6" class="map__square" />
+                <path class="map__road" d="M195 0V520M355 0V520M0 165H600M0 325H600" />
+                <path class="map__route" d="M480 520V325H355V250H340" />
+                <text class="map__label" x="275" y="250" text-anchor="middle">STEVENSON SQ</text>
+                <text class="map__street" x="203" y="120" transform="rotate(-90 203 120)">OLDHAM ST</text>
+                <text class="map__street" x="440" y="318">COPPER ROW</text>
+                <text class="map__street" x="488" y="505">TO PICCADILLY</text>
+                <g class="map__pin" transform="translate(340 250)"><circle r="30" class="map__pulse" /><circle r="9" /></g>
+                <text class="map__name" x="362" y="236">STROP</text>
+              </svg>
+              <div class="visit__live" data-map-live role="region" aria-label="Map showing Strop in Manchester's Northern Quarter, near Stevenson Square"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- The close: Trizen's invitation -->
+        <section class="close" id="trizen" aria-label="Built by Trizen">
+          <div class="close__media" aria-hidden="true">
+            <img src="media/stills/s1-outside.webp" srcset="media/stills/s1-outside-sm.webp 900w, media/stills/s1-outside.webp 1536w" sizes="100vw" alt="" width="1536" height="1024" loading="lazy" data-parallax="8" />
+          </div>
+          <div class="close__pole" aria-hidden="true">
+            <span class="pole"><i class="pole__cap"></i><i class="pole__glass"></i><i class="pole__cap pole__cap--bottom"></i></span>
+          </div>
+          <div class="close__content">
+            <p class="close__line" data-rise>See you in<br /><em>three weeks.</em></p>
+            <div class="close__invite">
+              <p class="close__mark" data-fade><span>TRIZEN</span><span class="mono" data-for-line>A concept by Trizen Technologies</span></p>
+              <h2 class="close__title" data-rise>Imagine this<br />for <em data-for-shop>your shop</em>.</h2>
+              <p class="close__body" data-fade>
+                The website, the thirty-second booking, the walk-in queue, and the owner’s side that confirms, reminds and rebooks on
+                its own.
+              </p>
+              <div class="close__actions" data-fade>
+                <a class="button button--brass" href="https://www.trizentechnologies.com/contact" target="_blank" rel="noopener" data-magnetic><span>Built by Trizen</span></a>
+                <a class="link" href="owner.html">See the owner’s side</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <div class="footer__top">
+            <p class="footer__line">Short back.<br /><em>Sharp sides.</em></p>
+            <nav class="footer__links" aria-label="Footer">
+              <div>
+                <p class="label">Strop</p>
+                <a href="#shop" data-go>The shop</a>
+                <a href="#prices" data-go>Prices</a>
+                <a href="#barbers" data-go>Barbers</a>
+                <a href="#book" data-go>Book a chair</a>
+              </div>
+              <div>
+                <p class="label">Visit</p>
+                <span>7 Copper Row</span>
+                <span>Northern Quarter</span>
+                <span>Manchester M4</span>
+                <a href="tel:+441614960718">0161 496 0718</a>
+              </div>
+              <div>
+                <p class="label">Open</p>
+                <span>Mon – Fri 9am – 8pm</span>
+                <span>Saturday 8am – 6pm</span>
+                <span>Sunday 10am – 4pm</span>
+              </div>
+              <div>
+                <p class="label">Trizen</p>
+                <a href="https://trizentechnologies.com" target="_blank" rel="noopener">Built by Trizen</a>
+                <a href="https://www.trizentechnologies.com/contact" target="_blank" rel="noopener">Contact</a>
+                <a href="owner.html">The owner’s side</a>
+              </div>
+            </nav>
+          </div>
+          <p class="footer__word" data-footer-word aria-hidden="true">STROP</p>
+          <div class="footer__bottom mono">
+            <span>&copy; 2026 Strop</span>
+            <span>A fictional barbers, created as a concept by Trizen Technologies.</span>
+            <a href="#top" data-go>Back to the start</a>
+          </div>
+        </footer>
+      </div>
+    </main>
+
+    <div class="lightbox" data-lightbox hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+      <div class="lightbox__stage"><img class="lightbox__img" data-lightbox-img alt="" /></div>
+      <div class="lightbox__bar">
+        <p class="mono" data-lightbox-count>01 / 06</p>
+        <p class="lightbox__caption" data-lightbox-caption></p>
+        <div class="lightbox__nav">
+          <button type="button" class="round" data-lightbox-prev aria-label="Previous photo">←</button>
+          <button type="button" class="round" data-lightbox-next aria-label="Next photo">→</button>
+          <button type="button" class="link" data-lightbox-close>Close</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cursor" data-cursor-ring aria-hidden="true"><span></span></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
