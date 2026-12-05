@@ -33,13 +33,13 @@ With reduced motion turned on, each line shows a still instead of the moving fil
 ## The rest of the site
 
 - **Ticker tapes:** two bands of words crossing at the top of the page. They speed up with the scroll and turn round when you scroll back up.
-- **The shop, live:** the time in Manchester on a split-flap clock, what each chair is doing right now (cutting and when it's free, free, or day off), how long a walk-in would wait, and **Join the queue**, which holds a place from your phone. When the shop is closed it says so and offers a booking instead. The chairs are made up but steady: the same minute always shows the same thing.
+- **The shop, live:** the time in Manchester on a split-flap clock, what each chair is doing right now (cutting and when it's free, free, or day off), how long a walk-in would wait, and **Join the queue**, which holds a place from your phone. When the shop is closed it says so and offers a booking instead. The chairs are made up but steady: the same minute always shows the same thing. Under the photo of the shop, "Good to know": the practical things people ask before they come in (walk-ins, paying, coffee and Wi-Fi, access, parking).
 - **Prices:** a felt letter board, the kind every barbers has on the wall. Tap a line and a brass pointer slides to it, and the card beside it rolls to the price and says who is best for it. "Book this" carries the choice into the booking.
 - **The barbers:** a 3D carousel of the three barbers. Drag it, swipe it, use the arrows or the keyboard. Each card shows when that barber is next free, and "Book with …" carries them into the booking.
 - **The work:** six photos, each opening full screen from its tile, plus reviews.
 - **Book:** service, barber, day and time, then a name and a mobile. Choosing a service or a barber moves on by itself. Times come from each barber's diary, with their days off. Confirming shows the text the customer would get on a phone, offers the booking as a calendar file, and keeps it in this browser (`localStorage`) for the owner's side.
 - **Visit:** a live open or closed line in UK time, today's hours marked, directions, and a real map.
-- **The ending:** a turning barber pole, "See you in three weeks", then "Imagine this for your shop" and a link to Trizen.
+- **The ending:** "See you in three weeks" over the shopfront at dusk, then "Imagine this for your shop" and a link to Trizen.
 
 ## The map
 

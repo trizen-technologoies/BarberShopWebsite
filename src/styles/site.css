@@ -1098,21 +1098,46 @@
   object-fit: cover;
 }
 
-.shop__photo figcaption,
 .close__mark .mono {
   font-size: 12px;
   letter-spacing: 0.06em;
   color: var(--faint);
 }
 
-.shop__photo figcaption {
-  display: flex;
-  gap: 16px;
-  margin-top: 16px;
+/* Under the photo: the practical things people ask before they come in. */
+.know {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px 24px;
+  margin-top: 28px;
 }
 
-.shop__photo figcaption span {
+.know div {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.know dt {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
   color: var(--brass);
+}
+
+.know dd {
+  font-size: 16px;
+  line-height: 1.4;
+  color: var(--cream);
+}
+
+@media (min-width: 900px) {
+  .know {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 599px) {
@@ -2738,64 +2763,6 @@
   gap: 18px 30px;
 }
 
-/* A turning barber pole, in CSS: stripes rising behind curved glass, between brass caps. */
-.close__pole {
-  display: none;
-}
-
-.pole {
-  display: grid;
-  justify-items: center;
-  width: clamp(80px, 7vw, 116px);
-  filter: drop-shadow(0 30px 50px rgba(0, 0, 0, 0.6));
-}
-
-.pole__cap {
-  width: 128%;
-  height: 34px;
-  border-radius: 50% 50% 10px 10px / 70% 70% 10px 10px;
-  background: linear-gradient(90deg, #5c4520, #f2d69c 34%, #c19a57 56%, #4e3a1b);
-}
-
-.pole__cap--bottom {
-  border-radius: 10px 10px 50% 50% / 10px 10px 70% 70%;
-}
-
-.pole__glass {
-  position: relative;
-  width: 100%;
-  height: clamp(300px, 46vh, 500px);
-  overflow: hidden;
-  background: repeating-linear-gradient(60deg, var(--red) 0 22px, #f4efe6 22px 44px, var(--blue) 44px 66px, #f4efe6 66px 88px) 0 0 / 100% 176px;
-  animation: pole 2.6s linear infinite;
-  box-shadow: 0 0 90px rgba(255, 220, 170, 0.18);
-}
-
-.pole__glass::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, rgba(0, 0, 0, 0.55), rgba(255, 255, 255, 0.28) 28%, rgba(255, 255, 255, 0.05) 46%, rgba(0, 0, 0, 0.15) 70%, rgba(0, 0, 0, 0.65));
-}
-
-/* At 60deg the stripes repeat every 176px straight up, so tiles of that height meet without a seam
-   and moving that far loops seamlessly. */
-@keyframes pole {
-  to { background-position: 0 -176px; }
-}
-
-@media (min-width: 1000px) {
-  .close {
-    grid-template-columns: auto 1fr;
-    gap: clamp(60px, 8vw, 140px);
-    align-items: center;
-  }
-
-  .close__pole {
-    display: block;
-  }
-}
-
 /* ---------- The footer ---------- */
 
 .footer {
@@ -2984,7 +2951,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .pole__glass,
   .hero__cue i,
   .hero__rec i,
   .pin__pulse {
